@@ -53,3 +53,10 @@ A collection of some frontend applications containing various ideas and concepts
 - **[Application Files](HTML%20%26%20CSS%20Tutorials/Fill%20Element%20Background%20From%20Other%20Element)**
 - **[Live Preview](https://codepen.io/Ahmed-Abdelhameed/full/yyaYpxR)**
 - **[YouTube](https://youtu.be/IzFkQNzXE5I)**
+
+### Mix Blend Loading
+- **Description**: This app shows the word "Loading" in large white letters on a black background.
+A white block slides back and forth across the word, flipping the letter colors as it passes over them.
+- **[Application Files](HTML%20%26%20CSS%20Tutorials/Mix%20Blend%20Loading)**
+- **[Live Preview](https://codepen.io/editor/Ahmed-Abdelhameed/pen/01a2468f-cab4-7cd3-8a20-99be842d1275?panel=false&show=preview)**
+- **[YouTube](https://youtu.be/bghIzLAAq-U)**
