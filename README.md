@@ -16,7 +16,7 @@ A collection of some FrontEnd applications containing various ideas and concepts
    - [Text Fill Effect On Hover](#text-fill-effect-on-hover)
    - [Typewriter Effect With Pure CSS](#typewriter-effect-with-pure-css)
 
-2. [HTML - CSS & JS Tutorial](#html--css--js-tutorial)
+2. [HTML - CSS & JS Tutorial](#html---css--js-tutorial)
    - [](#)
 
 3. [Getting Started (How to Use)](#getting-started-how-to-use)
@@ -38,7 +38,7 @@ A collection of some FrontEnd applications containing various ideas and concepts
 - **[YouTube](https://youtu.be/glJpwN7Leaw)**
 
 ### Create Tooltip in All Directions
-- **Discription**: This app displays a button that shows a tooltip when you hover over it. The tooltip fades in smoothly and can appear above or below the button depending on the desired direction.
+- **Description**: This app displays a button that shows a tooltip when you hover over it. The tooltip fades in smoothly and can appear above or below the button depending on the desired direction.
 - **[Application Files](HTML%20%26%20CSS%20Tutorials/Create%20Tooltip%20in%20All%20Directions)**
 - **[Live Preview](https://codepen.io/Ahmed-Abdelhameed/full/yyOZNQr)**
 - **[YouTube](https://youtu.be/_qWPmT3eSvM)**
@@ -85,7 +85,7 @@ When you hover over it, an orange color fills the letters smoothly from left to 
 ### Typewriter Effect With Pure CSS
 - **Description**: This app displays the text "Welcome To Elzero Web School" on a dark background.
 The text types itself out letter by letter while a blinking cursor stays at the end.
-- **[Application Files](HTML%20%26%20CSS%20Tutorials/Text%20Fill%20Effect%20On%20Hover)**
+- **[Application Files](HTML%20%26%20CSS%20Tutorials/Typewriter%20Effect%20With%20Pure%20CSS)**
 - **[Live Preview](https://codepen.io/editor/Ahmed-Abdelhameed/pen/01a2474d-02cd-7877-a9ca-6b90197cd446?panel=false&show=preview)**
 - **[YouTube](https://youtu.be/O25FkK7zZXA)**
 
