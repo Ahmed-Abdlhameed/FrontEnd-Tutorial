@@ -60,3 +60,10 @@ A white block slides back and forth across the word, flipping the letter colors 
 - **[Application Files](HTML%20%26%20CSS%20Tutorials/Mix%20Blend%20Loading)**
 - **[Live Preview](https://codepen.io/editor/Ahmed-Abdelhameed/pen/01a2468f-cab4-7cd3-8a20-99be842d1275?panel=false&show=preview)**
 - **[YouTube](https://youtu.be/bghIzLAAq-U)**
+
+### Multiple Dotted Loader
+- **Description**: This app displays a loading spinner made of a blue ring with a smaller green ring inside it.
+The outer ring spins clockwise while the inner ring spins the opposite way, both with dotted edges.
+- **[Application Files](HTML%20%26%20CSS%20Tutorials/Multiple%20Dotted%20Loader)**
+- **[Live Preview](https://codepen.io/editor/Ahmed-Abdelhameed/pen/01a246fa-2187-7033-b44e-a56c2a8b50be?panel=false&show=preview)**
+- **[YouTube](https://youtu.be/54HVrgkXz4g)**
