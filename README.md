@@ -1,22 +1,29 @@
-# Frontend-Tutorial
+# FrontEnd-Tutorial
 
-A collection of some frontend applications containing various ideas and concepts that i've watched on YouTube then applied it myself to better enhance my understanding of the basic web languages: HTML, CSS & JS and how they work together.
-
----
+A collection of some frontEnd applications containing various ideas and concepts that i've watched on YouTube then applied it myself to better enhance my understanding of the basic web languages: HTML, CSS & JS and how they work together.
 
 ## Table of Contents
 
-1. [HTML & CSS Tutorials](#html--css-tutorials)
+1. [HTML & CSS Tutorial](#html--css-tutorial)
    - [Animated Wavy Background](#animated-wavy-background)
    - [Create Ribbon Without Images](#create-ribbon-without-images)
    - [Create Tooltip in All Directions](#create-tooltip-in-all-directions)
    - [Create Triangle With Clip Path](#create-triangle-with-clip-path)
    - [Customize Scrollbar With CSS](#customize-scrollbar-with-css)
    - [Fill Element Background From Other Element](#fill-element-background-from-other-element)
+   - [Mix Blend Loading](#mix-blend-loading)
+   - [Multiple Dotted Loader](#multiple-dotted-loader)
+   - [Text Fill Effect On Hover](#text-fill-effect-on-hover)
+   - [Typewriter Effect With Pure CSS](#typewriter-effect-with-pure-css)
 
----
+2. [HTML - CSS & JS Tutorial](#html--css--js-tutorial)
+   - [](#)
 
-## HTML & CSS Tutorials
+3. [Getting Started (How to Use)](#getting-started-how-to-use)
+4. [Contributions (Adding Your Own Solutions)](#contributions-adding-your-own-solutions)
+5. [License & Author](#license--author)
+
+## HTML & CSS Tutorial
 
 ### Animated Wavy Background
 - **Description**: This app shows a centered card with a title and a text. Behind it, a large animated blue background shape waves smoothly, creating a dynamic floating effect.
@@ -74,3 +81,26 @@ When you hover over it, an orange color fills the letters smoothly from left to 
 - **[Application Files](HTML%20%26%20CSS%20Tutorials/Text%20Fill%20Effect%20On%20Hover)**
 - **[Live Preview](https://codepen.io/editor/Ahmed-Abdelhameed/pen/01a24703-9494-7bd3-bd4e-1e0dd5ef6b02?panel=false&show=preview)**
 - **[YouTube](https://youtu.be/ONY9ZZuoz5A)**
+
+### Typewriter Effect With Pure CSS
+- **Description**: This app displays the text "Welcome To Elzero Web School" on a dark background.
+The text types itself out letter by letter while a blinking cursor stays at the end.
+- **[Application Files](HTML%20%26%20CSS%20Tutorials/Text%20Fill%20Effect%20On%20Hover)**
+- **[Live Preview](https://codepen.io/editor/Ahmed-Abdelhameed/pen/01a2474d-02cd-7877-a9ca-6b90197cd446?panel=false&show=preview)**
+- **[YouTube](https://youtu.be/O25FkK7zZXA)**
+
+## HTML - CSS & JS Tutorial
+
+## Getting Started (How to Use)
+
+1. Navigate to tutorials folders to review the tutorials and its solutions.
+2. Experiment the code in each folder to review the output of the tutorial solution.
+3. You can simply view the live output of the task by visiting the CodePen Preview links at the README file.
+
+## Contributions (Adding Your Own Solutions)
+
+Feel free to fork the repository and contribute by adding more tutorials or improving the existing solutions. Pull requests are welcomed!
+
+## License & Author
+
+This repository is for personal documentation purposes. Feel free to use or distribute its content as you wish. Built by **Ahmed Abdelhameed**. Find me on [GitHub](https://github.com/Ahmed-Abdlhameed).
