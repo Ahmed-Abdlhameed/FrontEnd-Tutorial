@@ -67,3 +67,10 @@ The outer ring spins clockwise while the inner ring spins the opposite way, both
 - **[Application Files](HTML%20%26%20CSS%20Tutorials/Multiple%20Dotted%20Loader)**
 - **[Live Preview](https://codepen.io/editor/Ahmed-Abdelhameed/pen/01a246fa-2187-7033-b44e-a56c2a8b50be?panel=false&show=preview)**
 - **[YouTube](https://youtu.be/54HVrgkXz4g)**
+
+### Text Fill Effect On Hover
+- **Description**: This app displays a heading with outlined white text, centered on the page.
+When you hover over it, an orange color fills the letters smoothly from left to right.
+- **[Application Files](HTML%20%26%20CSS%20Tutorials/Text%20Fill%20Effect%20On%20Hover)**
+- **[Live Preview](https://codepen.io/editor/Ahmed-Abdelhameed/pen/01a24703-9494-7bd3-bd4e-1e0dd5ef6b02?panel=false&show=preview)**
+- **[YouTube](https://youtu.be/ONY9ZZuoz5A)**
