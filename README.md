@@ -6,8 +6,8 @@ A collection of some FrontEnd applications containing various ideas and concepts
 
 1. [HTML & CSS Tutorial](#html--css-tutorial)
    - [Animated Wavy Background](#animated-wavy-background)
-   - [Create Ribbon Without Images](#create-ribbon-without-images)
-   - [Create Tooltip in All Directions](#create-tooltip-in-all-directions)
+   - [Create Ribbon Without Image](#create-ribbon-without-image)
+   - [Create Tooltip in All Direction](#create-tooltip-in-all-direction)
    - [Create Triangle With Clip Path](#create-triangle-with-clip-path)
    - [Customize Scrollbar With CSS](#customize-scrollbar-with-css)
    - [Fill Element Background From Other Element](#fill-element-background-from-other-element)
@@ -18,7 +18,7 @@ A collection of some FrontEnd applications containing various ideas and concepts
 
 2. [HTML - CSS & JS Tutorial](#html---css--js-tutorial)
    - [Animate Width On Scrolling](#animate-width-on-scrolling)
-   - [Count Input Character & Fill Border](#count-input-character--fill-content)
+   - [Count Input Character & Fill Border](#count-input-character--fill-border)
 
 3. [Getting Started (How to Use)](#getting-started-how-to-use)
 4. [Contributions (Adding Your Own Solutions)](#contributions-adding-your-own-solutions)
