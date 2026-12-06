@@ -19,6 +19,7 @@ A collection of some FrontEnd applications containing various ideas and concepts
 2. [HTML - CSS & JS Tutorial](#html---css--js-tutorial)
    - [Animate Width On Scrolling](#animate-width-on-scrolling)
    - [Count Input Character & Fill Border](#count-input-character--fill-border)
+   - [Create Countdown Timer](#create-countdown-timer)
 
 3. [Getting Started (How to Use)](#getting-started-how-to-use)
 4. [Contributions (Adding Your Own Solutions)](#contributions-adding-your-own-solutions)
@@ -105,6 +106,13 @@ As you type, a line under the input fills up and changes from blue to orange to 
 - **[Application Files](HTML%20-%20CSS%20%26%20JS%20Tutorial/Count%20Input%20Character%20%26%20Fill%20Border)**
 - **[Live Preview](https://codepen.io/editor/Ahmed-Abdelhameed/pen/01a24a0a-db96-70a8-ac0c-6b5a4ef63323?panel=false&show=preview)**
 - **[YouTube](https://youtu.be/IERb1PWX8hE)**
+
+### Create Countdown Timer
+- **Description**: This app shows a countdown timer with boxes for days, hours, minutes, and seconds in a rounded gray card.
+The numbers update every second until the target date is reached, then the timer is replaced by the word "EXPIRED".
+- **[Application Files](HTML%20-%20CSS%20%26%20JS%20Tutorial/Create%20Countdown%20Timer)**
+- **[Live Preview](https://codepen.io/editor/Ahmed-Abdelhameed/pen/01a24a22-b7b0-73d1-b447-6a48d03a45ad?panel=false&show=preview)**
+- **[YouTube](https://youtu.be/eFsiOTJrrE8)**
 
 ## Getting Started (How to Use)
 
