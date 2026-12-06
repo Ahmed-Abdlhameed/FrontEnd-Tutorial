@@ -17,7 +17,7 @@ A collection of some FrontEnd applications containing various ideas and concepts
    - [Typewriter Effect With Pure CSS](#typewriter-effect-with-pure-css)
 
 2. [HTML - CSS & JS Tutorial](#html---css--js-tutorial)
-   - [](#)
+   - [Animate Width On Scrolling](#animate-width-on-scrolling)
 
 3. [Getting Started (How to Use)](#getting-started-how-to-use)
 4. [Contributions (Adding Your Own Solutions)](#contributions-adding-your-own-solutions)
