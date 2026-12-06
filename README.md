@@ -18,6 +18,7 @@ A collection of some FrontEnd applications containing various ideas and concepts
 
 2. [HTML - CSS & JS Tutorial](#html---css--js-tutorial)
    - [Animate Width On Scrolling](#animate-width-on-scrolling)
+   - [Count Input Character & Fill Border](#count-input-character--fill-content)
 
 3. [Getting Started (How to Use)](#getting-started-how-to-use)
 4. [Contributions (Adding Your Own Solutions)](#contributions-adding-your-own-solutions)
@@ -97,6 +98,13 @@ When you scroll down to the skills section, the bars fill up smoothly to show ea
 - **[Application Files](HTML%20-%20CSS%20%26%20JS%20Tutorial/Animate%20Width%20On%20Scrolling)**
 - **[Live Preview](https://codepen.io/editor/Ahmed-Abdelhameed/pen/01a249ec-16ef-7c95-b824-7bdd1d07d617?panel=false&show=preview)**
 - **[YouTube](https://youtu.be/sbIoIKI9FOc)**
+
+### Count Input Character & Fill Border
+- **Description**: This app shows a text input for a username with a counter below it that displays how many characters are left.
+As you type, a line under the input fills up and changes from blue to orange to red, and the counter turns red at zero.
+- **[Application Files](HTML%20-%20CSS%20%26%20JS%20Tutorial/Count%20Input%20Character%20%26%20Fill%20Border)**
+- **[Live Preview](https://codepen.io/editor/Ahmed-Abdelhameed/pen/01a24a0a-db96-70a8-ac0c-6b5a4ef63323?panel=false&show=preview)**
+- **[YouTube](https://youtu.be/IERb1PWX8hE)**
 
 ## Getting Started (How to Use)
 
