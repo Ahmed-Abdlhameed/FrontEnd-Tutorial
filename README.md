@@ -17,12 +17,8 @@ A collection of some FrontEnd applications containing various ideas and concepts
    - [Typewriter Effect With Pure CSS](#typewriter-effect-with-pure-css)
 
 2. [HTML - CSS & JS Tutorial](#html---css--js-tutorial)
-<<<<<<< Updated upstream
-   - [](#)
-=======
    - [Animate Width On Scrolling](#animate-width-on-scrolling)
-   - [Count Input Character & Fill Border](#count-input-character--fill-content)
->>>>>>> Stashed changes
+   - [Count Input Character & Fill Border](#count-input-character--fill-border)
 
 3. [Getting Started (How to Use)](#getting-started-how-to-use)
 4. [Contributions (Adding Your Own Solutions)](#contributions-adding-your-own-solutions)
