@@ -1,0 +1,23 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.counter {
+    margin: 50px auto;
+    width: fit-content;
+    background-color: #eee;
+    color: #333;
+    font-size: 50px;
+    padding: 50px 25px;
+    border-radius: 10px;
+    display: flex;
+    text-align: center;
+    gap: 30px;
+}
+.days, .hours, .minutes, .seconds {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
